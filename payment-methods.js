@@ -4,7 +4,7 @@
 var PAYMENT_METHODS = [
   { name: 'Credit or debit card', url: '', cta: 'by card',
     text: ' securely online with a credit or debit card.' },
-  { name: 'PayPal', url: '', cta: 'with PayPal',
+  { name: 'PayPal', url: 'https://www.paypal.com/qrcodes/p2pqrc/P659KUX4FLMZS', cta: 'with PayPal',
     text: ' with your PayPal balance, bank account, or card.' },
   { name: 'Venmo', url: '', handle: '', cta: 'with Venmo',
     text: ' on Venmo.' },
