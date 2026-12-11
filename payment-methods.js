@@ -3,7 +3,7 @@
 // Options left blank show as "Coming soon" placeholders on both pages.
 // Card: preorderUrl is used on shop.html, donateUrl (pay-what-you-want link) on donate.html.
 var PAYMENT_METHODS = [
-  { name: 'Credit or debit card', url: '', preorderUrl: 'https://buy.stripe.com/4gM3cv0BU4zK8BP9Pz3Ru00', donateUrl: '', cta: 'by card',
+  { name: 'Credit or debit card', url: '', preorderUrl: 'https://buy.stripe.com/4gM3cv0BU4zK8BP9Pz3Ru00', donateUrl: 'https://buy.stripe.com/5kQaEXbgy1ny7xLd1L3Ru01', cta: 'by card',
     text: ' securely online with a credit or debit card.' },
   { name: 'PayPal', url: 'https://www.paypal.com/qrcodes/p2pqrc/P659KUX4FLMZS', cta: 'with PayPal',
     text: ' with your PayPal balance, bank account, or card.' },
