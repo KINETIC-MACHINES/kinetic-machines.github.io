@@ -2,7 +2,7 @@
 // To turn on an online payment option, paste its link (https://...) or handle below.
 // Options left blank show as "Coming soon" placeholders on both pages.
 var PAYMENT_METHODS = [
-  { name: 'Credit or debit card', url: '', cta: 'by card',
+  { name: 'Credit or debit card', url: 'https://buy.stripe.com/4gM3cv0BU4zK8BP9Pz3Ru00', cta: 'by card',
     text: ' securely online with a credit or debit card.' },
   { name: 'PayPal', url: 'https://www.paypal.com/qrcodes/p2pqrc/P659KUX4FLMZS', cta: 'with PayPal',
     text: ' with your PayPal balance, bank account, or card.' },
